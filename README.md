@@ -25,9 +25,9 @@ A controller-first app for Windows that brings video, books, audiobooks, music a
 ### 🏡 Project Uri
 *a private AI companion for the whole household*
 
-A local-first assistant that runs on the family's own PC, with wall screens for the house and a personal assistant on every phone. Built with Team Dari for the DRUIC–UNLV Global AI Innovation Challenge.
+A local-first assistant that runs on the family's own PC and shows up on wall screens, phones, in VR, and on a pocket-sized companion device. Built with Team Dari for the DRUIC–UNLV Global AI Innovation Challenge.
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" /> <img src="https://img.shields.io/badge/Home_Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" /> <img src="https://img.shields.io/badge/Home_Assistant-18BCF2?style=flat-square&logo=homeassistant&logoColor=white" /> <img src="https://img.shields.io/badge/ESP32--S3-E7352C?style=flat-square&logo=espressif&logoColor=white" />
 
 </td>
 </tr>
